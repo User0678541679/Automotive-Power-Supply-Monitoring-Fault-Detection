@@ -85,4 +85,4 @@ Original grounded-probe diagnostic photograph and corrected P05 serial log are n
 
 ## Final schematic verification
 
-The December 2, 2026 saved ERC report records zero errors and zero warnings. Four checks were ignored: global label appears once, four connection points joined, SPICE model issue, and footprint filter mismatch. J1 maps pin 1 to A0, pin 2 to D5/GPIO14 and pin 3 to common GND; the board is separately USB powered. The final schematic uses matching local +5V labels for regulator and load. The original report predates ERC completion; the addendum supersedes its ERC status and clarifies the pull-down calculation.
+ERC report records zero errors and zero warnings. Four checks were ignored: global label appears once, four connection points joined, SPICE model issue, and footprint filter mismatch. J1 maps pin 1 to A0, pin 2 to D5/GPIO14 and pin 3 to common GND; the board is separately USB powered. The final schematic uses matching local +5V labels for regulator and load. The original report predates ERC completion; the addendum supersedes its ERC status and clarifies the pull-down calculation.
