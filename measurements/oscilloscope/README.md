@@ -1,0 +1,1 @@
+Seven original photographs supplied by the author. The .jfif file was renamed .jpg without changing its bytes. No native BMP files were supplied. Grounded-probe noise capture is missing. Automatic scope readings in single-trigger mode are not reliable quantitative transient measurements.
