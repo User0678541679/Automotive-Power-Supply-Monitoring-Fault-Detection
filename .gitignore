@@ -1,0 +1,9 @@
+# Generated local build/editor files
+*.tmp
+*.bak
+*.lck
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+.DS_Store
+Thumbs.db

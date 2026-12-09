@@ -15,7 +15,7 @@ A low-voltage bench prototype demonstrating analog power supply design, embedded
 | P05 Load switching | 0.03 V ON / 5.05 V OFF collector; estimated 10.68 mA load |
 | P06 Transients | Qualitative evidence of bulk capacitor suppression; quantitative result inconclusive |
 
-[Engineering validation report (PDF)](documentation/Power_Supply_Validation_Report.pdf) · [Revision addendum (PDF)](documentation/Validation_Report_Addendum.pdf) · [Final schematic (PDF)](schematic/Automotive_Power_Supply_Monitor.pdf) · [ERC report](schematic/ERC_Report.rpt)
+[Evidence index](documentation/Evidence_Index.md) · [Engineering validation report (PDF)](documentation/Power_Supply_Validation_Report.pdf) · [Revision addendum (PDF)](documentation/Validation_Report_Addendum.pdf) · [Final schematic (PDF)](schematic/Automotive_Power_Supply_Monitor.pdf) · [ERC report](schematic/ERC_Report.rpt)
 
 ## Architecture
 
@@ -69,7 +69,7 @@ Sustained undervoltage and overvoltage were not independently tested. The approx
 ## Repository contents
 
 - `firmware/`: three standalone Arduino sketches.
-- `documentation/`: engineering validation report.
+- `documentation/`: original engineering validation report, revision addendum, and evidence index.
 - `measurements/serial/`: original available ADC screenshots and fault log.
 - `measurements/oscilloscope/`: seven original scope photographs, including all four final comparison captures.
 - `schematic/`: final KiCad source, project settings, PDF and saved ERC report.
